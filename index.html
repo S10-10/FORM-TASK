@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <label for="Full Name">Full Name: </label>
+        <input type="text" name="Full Name" id="Full Name" required minlength="8" maxlength="18" >
+        <br>
+        <br>
+        <label for="Email">Email: </label>
+        <input type="email" name="Email" id="Email" required autocomplete="email">
+        <br>
+        <br>
+        <label for="Password">Password: </label>
+        <input type="password" name="passsword" id="password" required minlength="8" placeholder="********">
+        <br>
+        <br>
+        <label for="Phone">Phone:</label>
+        <input type="tel" placeholder="*********">
+        <br>
+        <br>
+        <label for="Website">Website:</label>
+        <input type="url" optional>
+        <br>
+        <br>
+        <label for="Birthdate"  min="2" max="20">Birth date: </label>
+        <input type="date" id="date" name="date">
+        <br>
+        <br>
+        <label for="Gender">Gender:</label>
+        <input type="radio" name="Gender" id="Male" value="Male">Male
+        <input type="radio" name="Gender" id="Female" value="Female">Female
+        <input type="radio" name="Gender" id="other" value="other">Other
+        <br>
+        <br>
+        <input type="checkbox" name="NewsLetter" id="subscribe" value="suscribe">
+        <label for="Subscribe">subscribe</label>
+        <br>
+        <br>
+        <label for="Country">Country:</label><br>
+        <select name="Country" id="Country">
+                <option value="">-- Select Country --</option>
+                <option value="egypt">Egypt</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="saudi">Saudi Arabia</option>
+                <option value="uae">UAE</option>
+        </select>
+        <br>
+        <br>
+        <fieldset>
+            <legend>Prefrences</legend>
+            <label for="Language">Favorite Language:</label>
+            <input list="Language" id="Language" name="Language">
+            <datalist id="Language">
+                <option value="Java">
+                <option value="Python">
+                <option value="JavaScript">
+                <option value="C++">
+                <option value="C#">
+            </datalist><br><br>
+        </fieldset>
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+    </form>
+</body>
+</html>
